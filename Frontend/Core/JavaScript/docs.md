@@ -849,13 +849,11 @@ render();
 
 | Resource | Description | Link |
 |---|---|---|
-| MDN Web Docs: JavaScript | The most complete JavaScript reference and guides | [![MDN](https://img.shields.io/badge/MDN-JavaScript%20Docs-000000?style=for-the-badge&logo=mdnwebdocs&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) |
-
-| JS Web Docs: JavaScript | The Complete JavaScript| [![JS](https://img.shields.io/badge/Docs-JavaScript%20Docs-000000?style=for-the-badge&logo=mdnwebdocs&logoColor=white)](https://javascript.info/) |
-
-| ECMAScript Specification | The official language standard | [![ECMAScript](https://img.shields.io/badge/ECMAScript-Spec-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://tc39.es/ecma262/) |
-| TC39 Proposals | Upcoming language features | [![TC39](https://img.shields.io/badge/TC39-Proposals-2F81F7?style=for-the-badge)](https://github.com/tc39/proposals) |
-| Can I use | Browser support tables | [![Can I use](https://img.shields.io/badge/Can%20I%20use-Browser%20Support-F38020?style=for-the-badge)](https://caniuse.com/) |
+| MDN Web Docs: JavaScript | Comprehensive JavaScript guides, tutorials, and reference documentation | [![MDN](https://img.shields.io/badge/MDN-JavaScript%20Docs-000000?style=for-the-badge&logo=mdnwebdocs&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) |
+| JavaScript.info | Modern JavaScript Tutorial covering fundamentals and advanced concepts | [![JavaScript.info](https://img.shields.io/badge/JavaScript.info-Tutorial-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://javascript.info/) |
+| ECMAScript Specification | Official language specification defining the ECMAScript standard (ECMA-262) | [![ECMAScript](https://img.shields.io/badge/ECMAScript-Spec-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://tc39.es/ecma262/) |
+| TC39 Proposals | Official repository for proposed additions and changes to the JavaScript language | [![TC39](https://img.shields.io/badge/TC39-Proposals-2F81F7?style=for-the-badge)](https://github.com/tc39/proposals) |
+| Can I use | Browser compatibility tables for modern web technologies and features | [![Can I use](https://img.shields.io/badge/Can%20I%20use-Browser%20Support-F38020?style=for-the-badge)](https://caniuse.com/) |
 
 ### 🎓 Recommended Tutorials
 
