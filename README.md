@@ -1,6 +1,14 @@
-<h1 align="center" style="display: flex; align-items: center; justify-content: center; gap: 10px;">
-  <img src="./assets/goal.png" width="40" height="40" alt="devbase logo">
-  devbase
+<h1 align="center">
+  <table align="center">
+    <tr>
+      <td valign="middle">
+        <img src="./assets/goal.png" width="40" height="40" alt="devbase logo">
+      </td>
+      <td valign="middle">
+        devbase
+      </td>
+    </tr>
+  </table>
 </h1>
 
 <p align="center">
