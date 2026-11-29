@@ -1112,10 +1112,26 @@ npm run preview    # test the production build locally
 | You Might Not Need an Effect | When not to use `useEffect` | [![Effects](https://img.shields.io/badge/React-You%20Might%20Not%20Need%20an%20Effect-F38020?style=for-the-badge)](https://react.dev/learn/you-might-not-need-an-effect) |
 | React TypeScript Cheatsheet | Typing components, props and hooks | [![React TS](https://img.shields.io/badge/React-TypeScript%20Cheatsheet-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://react-typescript-cheatsheet.netlify.app/) |
 
+
 ### 🧰 Popular Libraries
 
 | Resource | Description | Link |
 |---|---|---|
 | React Router | Routing for React apps | [![React Router](https://img.shields.io/badge/React%20Router-Docs-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)](https://reactrouter.com/) |
 | TanStack Query | Fetching and caching server data | [![TanStack Query](https://img.shields.io/badge/TanStack%20Query-Docs-FF4154?style=for-the-badge)](https://tanstack.com/query/latest) |
-| React Testing Library | Test components like a user | [![Testing Library](https://img.shields.io/badge/Testing%20L
+| React Testing Library | Test components like a user | [![Testing Library](https://img.shields.io/badge/Testing%20Library-React-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white)](https://testing-library.com/docs/react-testing-library/intro/) |
+
+### 🎮 Practice Platforms
+
+| Resource | Description | Link |
+|---|---|---|
+| Frontend Mentor | Real-world UI challenges with designs | [![Frontend Mentor](https://img.shields.io/badge/Frontend%20Mentor-Challenges-3F54A3?style=for-the-badge)](https://www.frontendmentor.io/challenges) |
+| freeCodeCamp | Free front-end curriculum | [![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-Practice-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white)](https://www.freecodecamp.org/) |
+
+### 🔗 Related Pages
+
+<p align="center">
+  <a href="./cheat-sheet.md"><img src="https://img.shields.io/badge/React-Cheat%20Sheet-F38020?style=for-the-badge" alt="React Cheat Sheet" /></a>
+  <a href="./notes.md"><img src="https://img.shields.io/badge/React-Notes-3FB950?style=for-the-badge" alt="React Notes" /></a>
+</p>
+
