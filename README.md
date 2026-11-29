@@ -90,9 +90,9 @@ Everything that runs in the browser and shapes what users see and touch.
 |---|---|
 | MDN Web Docs | [click here](https://developer.mozilla.org/en-US/) |
 | Official React Docs | [click here](https://react.dev/learn) |
+| JavaScript.info | [click here](https://javascript.info/) |
 | CSS Reference / Tricks | [click here](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference) |
 | Practice Projects | [click here](https://www.frontendmentor.io/challenges) |
-
 ---
 
 <a id="backend"></a>
