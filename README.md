@@ -1,6 +1,6 @@
-<h1 align="center">
-  <img src="./assets/goal.png" width="40" height="40" alt="devbase logo">
-  &nbsp;devbase
+<h1 align="center">  
+  <img src="./assets/goal.png" width="40" height="40" alt="devbase logo">  
+  devbase  
 </h1>
 
 
