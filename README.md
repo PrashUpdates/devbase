@@ -26,7 +26,7 @@
 | 4 | [![DevOps & Cloud](https://img.shields.io/badge/DevOps%20%26%20Cloud-2496ED?style=for-the-badge&logo=docker&logoColor=white)](#devops) | Git, Docker, CI/CD, hosting, cloud |
 | 5 | [![Contributing](https://img.shields.io/badge/Contributing-3FB950?style=for-the-badge)](#contributing) | How to suggest changes |
 
----
+--
 
 <a id="frontend"></a>
 
