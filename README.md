@@ -1,15 +1,8 @@
 <h1 align="center">
-  <table align="center">
-    <tr>
-      <td valign="middle">
-        <img src="./assets/goal.png" width="40" height="40" alt="devbase logo">
-      </td>
-      <td valign="middle">
-        devbase
-      </td>
-    </tr>
-  </table>
+  <img src="./assets/goal.png" width="40" height="40" alt="devbase logo" align="middle">
+  &nbsp;devbase
 </h1>
+
 
 <p align="center">
   <strong>A practical, beginner-friendly handbook and cheat sheet for modern web development.</strong>
