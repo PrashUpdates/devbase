@@ -3,6 +3,8 @@
   devbase  
 </h1>
 
+<img src="./assets/devbase.png" width="40" height="40" alt="devbase logo">
+
 
 <p align="center">
   <strong>A practical, beginner-friendly handbook and cheat sheet for modern web development.</strong>
