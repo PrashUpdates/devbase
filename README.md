@@ -1,5 +1,10 @@
 <h1 align="center">devbase</h1>
 
+<h1 align="center">
+  <img src="./assets/brainstorm.png" width="35" height="35" alt="devbase logo">
+  devbase
+</h1>
+
 <p align="center">
   <strong>A practical, beginner-friendly handbook and cheat sheet for modern web development.</strong>
 </p>
