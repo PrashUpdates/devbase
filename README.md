@@ -33,7 +33,7 @@
 
 <a id="frontend"></a>
 
-## 🔗 Frontend
+## 🎴 Frontend
 
 Everything that runs in the browser and shapes what users see and touch.
 
