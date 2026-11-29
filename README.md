@@ -113,7 +113,7 @@ The server side: business logic, APIs and everything users never see.
   </a>
 </p>
 
-### ✅ Technology Checklist
+### 🔗 Technology Checklist
 
 **Languages**
 - [ ] **Python**: readable, versatile, great for APIs and automation · [Docs](#) · [Cheat Sheet](#) · [Notes](#)
@@ -156,7 +156,7 @@ The server side: business logic, APIs and everything users never see.
 
 <a id="databases"></a>
 
-## 🗄️ Databases
+## 📦 Databases
 
 Where data lives: storing, querying and caching it efficiently.
 
@@ -166,7 +166,7 @@ Where data lives: storing, querying and caching it efficiently.
   </a>
 </p>
 
-### ✅ Technology Checklist
+### 🔗 Technology Checklist
 
 **Relational (SQL)**
 - [ ] **SQL Basics**: SELECT, JOIN, GROUP BY, indexes · [Docs](#) · [Cheat Sheet](#) · [Notes](#)
@@ -228,7 +228,7 @@ Version control, containers, deployment and the platforms that run your code.
   </a>
 </p>
 
-### ✅ Technology Checklist
+### 🔗 Technology Checklist
 
 **Version Control**
 - [ ] **Git**: tracking changes, branching, merging · [Docs](#) · [Cheat Sheet](#) · [Notes](#)
