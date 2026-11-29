@@ -1,4 +1,4 @@
-<h1 align="center">
+<h1 align="center" style="display: flex; align-items: center; justify-content: center; gap: 10px;">
   <img src="./assets/goal.png" width="40" height="40" alt="devbase logo">
   devbase
 </h1>
