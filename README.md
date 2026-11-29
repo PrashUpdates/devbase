@@ -3,7 +3,9 @@
   devbase  
 </h1>
 
+<h1 align="center">
 <img src="./assets/devbase.png" height="70" alt="devbase logo">
+</h1>
 
 
 <p align="center">
