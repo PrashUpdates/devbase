@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="./assets/brain.png" width="35" height="35" alt="devbase logo">
+  <img src="./assets/goal.png" width="35" height="35" alt="devbase logo">
   devbase
 </h1>
 
