@@ -1,4 +1,4 @@
-<h1 align="center">📚 Developer Handbook</h1>
+<h1 align="center">devbase</h1>
 
 <p align="center">
   <strong>A practical, beginner-friendly handbook and cheat sheet for modern web development.</strong>
