@@ -3,7 +3,7 @@
 </h1> 
 
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://img.shields.io/badge/Status-Work%20in%20Progress-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Updated-Daily-brightgreen?style=for-the-badge" />
   <img src="https://img.shields.io/badge/PRs-Welcome-blue?style=for-the-badge" />
@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Databases-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/DevOps-2496ED?style=flat-square&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Cloud-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" />
-</p>
+</p> -->
 
 
 ## 🧭 Table of Contents
