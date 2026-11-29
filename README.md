@@ -18,8 +18,6 @@
 </p> -->
 
 
-## 🧭 Table of Contents
-
 | # | Section | What's inside |
 |---|---|---|
 | 1 | [![Frontend](https://img.shields.io/badge/Frontend-E34F26?style=for-the-badge&logo=html5&logoColor=white)](#frontend) | HTML, CSS, JavaScript, frameworks, tooling |
