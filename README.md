@@ -1,5 +1,5 @@
 <h1 align="center">
-<img src="./assets/devbase.png" height="70" alt="devbase logo">
+<img src="./assets/devbase.png"  height="100" alt="devbase logo">
 </h1>
 
 
