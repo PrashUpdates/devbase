@@ -21,15 +21,6 @@
   <img src="https://img.shields.io/badge/Cloud-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" />
 </p>
 
----
-
-## 📖 About
-
-**Developer Handbook** is an open guide to modern web development, covering Frontend, Backend, Databases, and DevOps & Cloud. Each technology has its own documentation, cheat sheet and notes.
-
-> **Legend:** `[ ]` not started · `[x]` documented
-
----
 
 ## 🧭 Table of Contents
 
