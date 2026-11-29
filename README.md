@@ -33,7 +33,7 @@
 
 <a id="frontend"></a>
 
-## 🎨 Frontend
+## 🔗 Frontend
 
 Everything that runs in the browser and shapes what users see and touch.
 
@@ -43,7 +43,7 @@ Everything that runs in the browser and shapes what users see and touch.
   </a>
 </p>
 
-### ✅ Technology Checklist
+### 🔗 Technology Checklist
 
 **Core**
 - [ ] **HTML5**: page structure and semantic markup · [Docs](https://github.com/PrashUpdates/techstack-handbook/blob/main/Frontend/Core/HTML5/docs.md) · [Cheat Sheet](https://github.com/PrashUpdates/techstack-handbook/blob/main/Frontend/Core/HTML5/cheat-sheet.md) · [Notes](https://github.com/PrashUpdates/techstack-handbook/blob/main/Frontend/Core/HTML5/notes.md)
