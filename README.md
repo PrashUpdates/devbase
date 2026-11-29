@@ -89,10 +89,25 @@ Everything that runs in the browser and shapes what users see and touch.
 | Resource | Link |
 |---|---|
 | MDN Web Docs | [click here](https://developer.mozilla.org/en-US/) |
-| Official React Docs | [click here](https://react.dev/learn) |
 | JavaScript.info | [click here](https://javascript.info/) |
-| CSS Reference / Tricks | [click here](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference) |
-| Practice Projects | [click here](https://www.frontendmentor.io/challenges) |
+| Official React Documentation | [click here](https://react.dev/learn) |
+| Devhints – React Cheatsheet | [click here](https://devhints.io/react) |
+| TypeScript Documentation | [click here](https://www.typescriptlang.org/docs/) |
+| Vue.js Documentation | [click here](https://vuejs.org/guide/introduction.html) |
+| Next.js Documentation | [click here](https://nextjs.org/docs/app/getting-started) |
+| Tailwind CSS Documentation | [click here](https://tailwindcss.com/docs/installation/using-vite) |
+| Bootstrap | [click here](https://getbootstrap.com/) |
+| Sass Documentation | [click here](https://sass-lang.com/documentation/) |
+| CSS Reference – MDN | [click here](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference) |
+| ECMAScript Specification | [click here](https://tc39.es/ecma262/) |
+| TC39 Proposals | [click here](https://github.com/tc39/proposals) |
+| Vite Documentation | [click here](https://vite.dev/guide/) |
+| npm Documentation | [click here](https://docs.npmjs.com/) |
+| Chrome DevTools Documentation | [click here](https://developer.chrome.com/docs/devtools) |
+| Can I use – Browser Compatibility | [click here](https://caniuse.com/) |
+| Frontend Mentor – Practice Projects | [click here](https://www.frontendmentor.io/challenges) |
+
+
 ---
 
 <a id="backend"></a>
