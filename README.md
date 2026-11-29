@@ -46,22 +46,26 @@ Everything that runs in the browser and shapes what users see and touch.
 ### 🔗 Technology Checklist
 
 **Core**
+
 - [ ] **HTML5**: page structure and semantic markup · [Docs](https://github.com/PrashUpdates/techstack-handbook/blob/main/Frontend/Core/HTML5/docs.md) · [Cheat Sheet](https://github.com/PrashUpdates/techstack-handbook/blob/main/Frontend/Core/HTML5/cheat-sheet.md) · [Notes](https://github.com/PrashUpdates/techstack-handbook/blob/main/Frontend/Core/HTML5/notes.md)
 - [ ] **CSS3**: styling, Flexbox, Grid, responsive design · [Docs](https://github.com/PrashUpdates/techstack-handbook/blob/main/Frontend/Core/CSS3/docs.md) · [Cheat Sheet](https://github.com/PrashUpdates/techstack-handbook/blob/main/Frontend/Core/CSS3/cheat-sheet.md) · [Notes](https://github.com/PrashUpdates/techstack-handbook/blob/main/Frontend/Core/CSS3/notes.md)
 - [ ] **JavaScript (ES6+)**: logic, DOM manipulation, async code · [Docs](https://github.com/PrashUpdates/techstack-handbook/blob/main/Frontend/Core/JavaScript/docs.md) · [Cheat Sheet](https://github.com/PrashUpdates/techstack-handbook/blob/main/Frontend/Core/JavaScript/cheat-sheet.md) · [Notes](https://github.com/PrashUpdates/techstack-handbook/blob/main/Frontend/Core/JavaScript/notes.md)
 - [ ] **TypeScript**: typed JavaScript for safer, larger projects · [Docs](https://github.com/PrashUpdates/techstack-handbook/blob/main/Frontend/Core/TypeScript/docs.md) · [Cheat Sheet](https://github.com/PrashUpdates/techstack-handbook/blob/main/Frontend/Core/TypeScript/cheat-sheet.md) · [Notes](https://github.com/PrashUpdates/techstack-handbook/blob/main/Frontend/Core/TypeScript/notes.md)
 
 **Frameworks & Libraries**
-- [ ] **React.js**: component-based UIs · [Docs](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/React/docs.md) · [Cheat Sheet](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/React/cheat-sheet.md) · [Notes](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/React/notes.md)
-- [ ] **Vue.js**: progressive framework for interactive UIs · [Docs](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/Vue/docs.md) · [Cheat Sheet](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/Vue/cheat-sheet.md) · [Notes](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/Vue/notes.md)
-- [ ] **Next.js**: React framework with routing and server rendering · [Docs](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/NextJS/docs.md) · [Cheat Sheet](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/NextJS/cheat-sheet.md) · [Notes](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/NextJS/notes.md)
+
+- [ ] **React.js**: component-based UIs · [Docs](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/React%20js/docs.md) · [Cheat Sheet](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/React%20js/cheat-sheet.md) · [Notes](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/React%20js/notes.md)
+- [ ] **Vue.js**: progressive framework for interactive UIs · [Docs](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/Vue%20js/docs.md) · [Cheat Sheet](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/Vue%20js/cheat-sheet.md) · [Notes](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/Vue%20js/notes.md)
+- [ ] **Next.js**: React framework with routing and server rendering · [Docs](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/Next%20js/docs.md) · [Cheat Sheet](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/Next%20js/cheat-sheet.md) · [Notes](https://github.com/PrashUpdates/devbase/blob/main/Frontend/Frameworks%20%26%20Libraries/Next%20js/notes.md)
 
 **Styling**
+
 - [ ] **Tailwind CSS**: utility-first styling · [Docs](#) · [Cheat Sheet](#) · [Notes](#)
 - [ ] **Bootstrap**: ready-made responsive components · [Docs](#) · [Cheat Sheet](#) · [Notes](#)
 - [ ] **Sass / SCSS**: CSS with variables, nesting and mixins · [Docs](#) · [Cheat Sheet](#) · [Notes](#)
 
 **Tooling**
+
 - [ ] **Vite**: fast dev server and build tool · [Docs](#) · [Notes](#)
 - [ ] **npm**: package management · [Docs](#) · [Notes](#)
 - [ ] **Browser DevTools**: debugging, network and performance · [Docs](#) · [Notes](#)
