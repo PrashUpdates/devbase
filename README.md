@@ -4,10 +4,6 @@
 
 
 <p align="center">
-  <strong>A practical, beginner-friendly handbook and cheat sheet for modern web development.</strong>
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Status-Work%20in%20Progress-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Updated-Daily-brightgreen?style=for-the-badge" />
   <img src="https://img.shields.io/badge/PRs-Welcome-blue?style=for-the-badge" />
